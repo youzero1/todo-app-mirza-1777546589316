@@ -1,0 +1,47 @@
+.form {
+  display: flex;
+  gap: 0.5rem;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 0.5rem;
+  box-shadow: var(--shadow-md);
+  border: 1.5px solid var(--color-border);
+  transition: border-color 0.15s;
+}
+
+.form:focus-within {
+  border-color: var(--color-primary);
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: var(--color-text);
+  background: transparent;
+  padding: 0.4rem 0.5rem;
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  width: 2.5rem;
+  height: 2.5rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s;
+}
+
+.button:hover {
+  background-color: var(--color-primary-hover);
+}

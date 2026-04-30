@@ -1,0 +1,131 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 0.85rem 1rem;
+  box-shadow: var(--shadow-sm);
+  border: 1.5px solid var(--color-border);
+  transition: box-shadow 0.15s, border-color 0.15s, opacity 0.15s;
+}
+
+.item:hover {
+  box-shadow: var(--shadow-md);
+  border-color: #c7d2fe;
+}
+
+.completed {
+  opacity: 0.6;
+}
+
+.checkbox {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s, border-color 0.15s;
+  color: #fff;
+}
+
+.checkbox:hover {
+  border-color: var(--color-primary);
+}
+
+.checkboxChecked {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.text {
+  font-size: 0.975rem;
+  font-weight: 500;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.completed .text {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.date {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.editInput {
+  width: 100%;
+  border: 1.5px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  padding: 0.2rem 0.4rem;
+  font-size: 0.975rem;
+  outline: none;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+.actions {
+  display: flex;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+  background: transparent;
+  color: var(--color-text-muted);
+}
+
+.actionBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.editBtn:hover:not(:disabled) {
+  background-color: #ede9fe;
+  color: var(--color-primary);
+}
+
+.deleteBtn:hover {
+  background-color: #fef2f2;
+  color: var(--color-danger);
+}
+
+.saveBtn {
+  color: var(--color-success);
+}
+
+.saveBtn:hover {
+  background-color: #f0fdf4;
+}
+
+.cancelBtn {
+  color: var(--color-danger);
+}
+
+.cancelBtn:hover {
+  background-color: #fef2f2;
+}
